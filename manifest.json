@@ -8,7 +8,7 @@
 "privacyPolicyUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
 "termsOfServiceUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
 "packageUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
-"devMode": false,
+"devMode": true,
 "components": [{
   "id": "top3peaks",
   "name": "Top 3 Peaks Chart",
