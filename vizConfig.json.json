@@ -1,0 +1,23 @@
+{
+"data": [{
+  "id": "concepts", "label": "Dados",
+  "elements": [
+    { "id": "dimension", "label": "Data", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+    { "id": "metric", "label": "Valor", "type": "METRIC", "options": { "min": 1, "max": 1 } }
+  ]
+}],
+"style": [{
+  "id": "intervalConfig", "label": "Intervalo",
+  "elements": [{
+    "id": "step", "label": "Saltar de N em N registros",
+    "type": "SELECT_SINGLE", "defaultValue": "1",
+    "options": [
+      { "label": "Todos os dias", "value": "1" },
+      { "label": "A cada 5 dias", "value": "5" },
+      { "label": "A cada 7 dias", "value": "7" },
+      { "label": "A cada 15 dias", "value": "15" },
+      { "label": "A cada 30 dias", "value": "30" }
+    ]
+  }]
+}]
+}

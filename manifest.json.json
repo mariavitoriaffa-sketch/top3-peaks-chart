@@ -1,0 +1,12 @@
+{
+"name": "Top3PeaksChart",
+"organization": "Sua Org",
+"description": "Top 3 picos com controle de intervalo",
+"packageUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
+"devMode": false,
+"components": [{
+  "id": "top3peaks",
+  "name": "Top 3 Peaks Chart",
+  "resource": { "js": "index.js", "config": "vizConfig.json" }
+}]
+}
