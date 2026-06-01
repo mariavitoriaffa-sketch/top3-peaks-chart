@@ -1,12 +1,22 @@
 {
 "name": "Top3PeaksChart",
-"organization": "Sua Org",
+"organization": "Minha Org",
 "description": "Top 3 picos com controle de intervalo",
+"logoUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
+"organizationUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
+"supportUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
+"privacyPolicyUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
+"termsOfServiceUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
 "packageUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
 "devMode": false,
 "components": [{
   "id": "top3peaks",
   "name": "Top 3 Peaks Chart",
-  "resource": { "js": "index.js", "config": "vizConfig.json" }
+  "description": "Exibe os 3 maiores picos do período com controle de salto",
+  "iconUrl": "https://mariavitoriaffa-sketch.github.io/top3-peaks-chart/",
+  "resource": {
+    "js": "index.js",
+    "config": "vizConfig.json"
+  }
 }]
 }
